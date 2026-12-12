@@ -62,7 +62,7 @@ strong { color: var(--ink); font-weight: 650 }
 .base a { padding-block: .45rem }
 @media (max-width: 50rem) {
   .layout { grid-template-columns: 1fr }
-  .contact { grid-row: 1 }
+  .questions + .contact { grid-row: 1 }
   .mail { width: min(100%, 20rem) }
   .hero { padding-bottom: 1.5rem }
 }
@@ -74,7 +74,6 @@ strong { color: var(--ink); font-weight: 650 }
   .base { align-items: flex-start; flex-direction: column }
   summary, .policy h2 { gap: .65rem; font-size: 1.05rem; grid-template-columns: 1.42rem 1fr auto }
   details p, .policy section p { padding-inline: 2.07rem 0 }
-  .policy + .contact { grid-row: auto }
 }
 @media print {
   :root { color-scheme: light; --bg: white; --ink: black; --surface: white; --muted: #222; --accent: #512800; --line: #bbb }
